@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cañón Defensor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <header class="hud">
+            <div class="stat">Nivel: <strong id="level">1</strong></div>
+            <div class="stat">Puntos: <strong id="score">0</strong></div>
+            <div class="stat">Vidas: <strong id="lives">3</strong></div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="480" height="640"></canvas>
+
+            <!-- Pantalla inicial -->
+            <div id="start-overlay" class="overlay">
+                <h1>🎯 Cañón Defensor</h1>
+                <p>Mueve el ratón hacia los lados para apuntar.<br><strong>Mantén presionado el clic</strong> para
+                    disparar.</p>
+                <button type="button" id="btn-start" class="btn" onclick="iniciarJuego()">Jugar Ahora</button>
+            </div>
+
+            <!-- Pantalla Game Over -->
+            <div id="gameover-overlay" class="overlay hidden">
+                <h1>💥 ¡Fin del Juego!</h1>
+                <p>Puntuación final: <strong id="final-score">0</strong></p>
+                <button type="button" id="btn-restart" class="btn" onclick="iniciarJuego()">Volver a intentar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/juego.js"></script>
+
+</body>
+
+</html>
